@@ -14,5 +14,13 @@ October 27th/In class
 #Link to Deployment:
 [Website](http://138.197.129.215/Group2Final/)
 
+###ERD
+[ERD](*insert link here*)
+
+###Database Language (SQL statements)
+[DDL](*insert link here*)
+
 ###Screen Drafts:
 [Screens](https://docs.google.com/document/d/1CtiVAJn8AwJastftgwJGILuagVx7gYhQVvQVRLYJCGs/edit)
+
+###Information Architecture (How the clicking works)
