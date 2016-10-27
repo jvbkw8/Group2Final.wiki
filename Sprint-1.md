@@ -20,7 +20,19 @@ October 27th/In class
 ###Database Language (SQL statements)
 [DDL](*insert link here*)
 
+###Bogus Data (used for testing)
+[](*insert link to page here*)
+
 ###Screen Drafts:
 [Screens](https://docs.google.com/document/d/1CtiVAJn8AwJastftgwJGILuagVx7gYhQVvQVRLYJCGs/edit)
 
 ###Information Architecture (How the clicking works)
+[](*insert link to page here*)
+
+##Responsibilities:
+*    Jared Bruemmer---
+*    Nathan Hensel---
+*    Robert Backus---
+*    Cameron Barker---
+*    Michael Kellmeyer---
+*    Austin Beydler---
