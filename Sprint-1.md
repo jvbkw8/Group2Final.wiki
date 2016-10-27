@@ -1,8 +1,9 @@
 This is the Sprint 1 Wiki!
-Meeting Place/Date:
+
+##Meeting Place/Date:
 October 27th/In class
 
-Members Attended:
+##Members Attended:
 *    Jared Bruemmer
 *    Nathan Hensel
 *    Robert Backus
