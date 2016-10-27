@@ -30,7 +30,7 @@ October 27th/In class
 [](*insert link to page here*)
 
 ##Responsibilities:
-*    Jared Bruemmer---
+*    Jared Bruemmer---(d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
 *    Nathan Hensel---
 *    Robert Backus---
 *    Cameron Barker---
