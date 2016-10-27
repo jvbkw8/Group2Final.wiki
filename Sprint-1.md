@@ -1,1 +1,11 @@
 This is the Sprint 1 Wiki!
+Meeting Place/Date:
+October 27th/In class
+
+Members Attended:
+*    Jared Bruemmer
+*    Nathan Hensel
+*    Robert Backus
+*    Cameron Barker
+*    Michael Kellmeyer
+*    Austin Beydler
