@@ -39,7 +39,7 @@ The testing documentation is located inside the requirements document.
 ##Responsibilities:
 *    Jared Bruemmer---Home Web Page and Screens(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
 *    Nathan Hensel---Database and SQL statements(https://github.com/jvbkw8/Group2Final/commit/de6b860c26a62789351f236b8632677848e3fc9d)
-*    Cameron Barker---Database and SQL statements
+*    Cameron Barker---Bogus Data(https://github.com/jvbkw8/Group2Final/commit/957f60e0a236c8a0c2c4d40ecce65edd0c839ec0)
 *    Robert Backus---ERD(https://github.com/jvbkw8/Group2Final/commit/f794a5380e23d01f0a3617fff1247ffe398b80c8)
 *    Michael Kellmeyer---Clicking Architecture(https://github.com/jvbkw8/Group2Final/commit/33ddbb06ec63b5844996eac1d1a9a495e5dff7a4)
 *    Austin Beydler---Starting login functionality
