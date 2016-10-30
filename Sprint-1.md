@@ -33,7 +33,7 @@ File is located in GitHub Repository
 File is also located in the GitHub Repository
 
 ##Responsibilities:
-*    Jared Bruemmer---Home Web Page(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
+*    Jared Bruemmer---Home Web Page and Screens(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
 *    Nathan Hensel---Database and SQL statements(https://github.com/jvbkw8/Group2Final/commit/de6b860c26a62789351f236b8632677848e3fc9d)
 *    Cameron Barker---Database and SQL statements
 *    Robert Backus---ERD(https://github.com/jvbkw8/Group2Final/commit/f794a5380e23d01f0a3617fff1247ffe398b80c8)
