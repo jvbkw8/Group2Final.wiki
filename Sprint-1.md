@@ -32,7 +32,7 @@ Sql file is located in GitHub Repository
 
 ##Responsibilities:
 *    Jared Bruemmer---Home Web Page(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
-*    Nathan Hensel---Database and SQL statements
+*    Nathan Hensel---Database and SQL statements(https://github.com/jvbkw8/Group2Final/commit/f172f5d2682987bd5a1d52c4bd53a4369f682100)
 *    Cameron Barker---Database and SQL statements
 *    Robert Backus---ERD
 *    Michael Kellmeyer---Clicking Architecture
