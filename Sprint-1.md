@@ -1,7 +1,7 @@
 This is the Sprint 1 Wiki!
 
 ##Meeting Places/Dates:
-October 27th/In class
+October 27th/In class  
 October 30th/Engineering Library
 
 ###Members Attended:
