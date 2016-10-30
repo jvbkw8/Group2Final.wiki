@@ -31,9 +31,9 @@ October 30th/Engineering Library
 [](*insert link to page here*)
 
 ##Responsibilities:
-*    Jared Bruemmer---(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
-*    Nathan Hensel---
-*    Robert Backus---
-*    Cameron Barker---
-*    Michael Kellmeyer---
-*    Austin Beydler---
+*    Jared Bruemmer---Home Web Page(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
+*    Nathan Hensel---Database and SQL statements
+*    Cameron Barker---Database and SQL statements
+*    Robert Backus---ERD
+*    Michael Kellmeyer---Clicking Architecture
+*    Austin Beydler---Starting login functionality
