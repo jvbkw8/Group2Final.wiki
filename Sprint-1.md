@@ -35,5 +35,5 @@ File is located in GitHub Repository
 *    Nathan Hensel---Database and SQL statements(https://github.com/jvbkw8/Group2Final/commit/de6b860c26a62789351f236b8632677848e3fc9d)
 *    Cameron Barker---Database and SQL statements
 *    Robert Backus---ERD
-*    Michael Kellmeyer---Clicking Architecture
+*    Michael Kellmeyer---Clicking Architecture(https://github.com/jvbkw8/Group2Final/commit/33ddbb06ec63b5844996eac1d1a9a495e5dff7a4)
 *    Austin Beydler---Starting login functionality
