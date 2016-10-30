@@ -19,7 +19,7 @@ October 30th/Engineering Library
 [ERD](https://www.draw.io/?state=%7B%22ids%22:%5B%220B8Goo6qg6K2Xc0NWc1EwMWF3Z1k%22%5D,%22action%22:%22open%22,%22userId%22:%22105217537276887232076%22%7D#G0B8Goo6qg6K2Xc0NWc1EwMWF3Z1k)
 
 ###Database Language (SQL statements)
-[DDL](*insert link here*)
+Sql file is located in GitHub Repository
 
 ###Bogus Data (used for testing)
 [](*insert link to page here*)
