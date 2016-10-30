@@ -22,7 +22,7 @@ October 30th/Engineering Library
 Sql file is located in GitHub Repository
 
 ###Bogus Data (used for testing)
-[](*insert link to page here*)
+File is located in GitHub Repository
 
 ###Screen Drafts:
 [Screens](https://docs.google.com/document/d/1CtiVAJn8AwJastftgwJGILuagVx7gYhQVvQVRLYJCGs/edit)
