@@ -1,7 +1,8 @@
 This is the Sprint 1 Wiki!
 
-##Meeting Place/Date:
+##Meeting Places/Dates:
 October 27th/In class
+October 30th/Engineering Library
 
 ###Members Attended:
 *    Jared Bruemmer
