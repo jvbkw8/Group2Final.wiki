@@ -32,6 +32,9 @@ File is located in GitHub Repository
 [Clicking Architecture](https://docs.google.com/document/d/1CHflYkcMrs4TYkaC0mGTpT0VkPbRAG1wWojMMHe7pP8/edit)  
 File is also located in the GitHub Repository
 
+###Testing
+The testing documentation is located inside the requirements document. [RESQ](https://docs.google.com/document/d/1X39wavZgXaxmuq5eNQPDhzt867erryJMsF3HklnYZ7o/edit#)
+
 ##Responsibilities:
 *    Jared Bruemmer---Home Web Page and Screens(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
 *    Nathan Hensel---Database and SQL statements(https://github.com/jvbkw8/Group2Final/commit/de6b860c26a62789351f236b8632677848e3fc9d)
