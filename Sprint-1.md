@@ -33,7 +33,8 @@ File is located in GitHub Repository
 File is also located in the GitHub Repository
 
 ###Testing
-The testing documentation is located inside the requirements document. [RESQ](https://docs.google.com/document/d/1X39wavZgXaxmuq5eNQPDhzt867erryJMsF3HklnYZ7o/edit#)
+[RESQ](https://docs.google.com/document/d/1X39wavZgXaxmuq5eNQPDhzt867erryJMsF3HklnYZ7o/edit#)  
+The testing documentation is located inside the requirements document. 
 
 ##Responsibilities:
 *    Jared Bruemmer---Home Web Page and Screens(https://github.com/jvbkw8/Group2Final/commit/d8be3c390247045a4c0ebb85d7fc48edf9220ee3)
