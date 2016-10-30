@@ -5,8 +5,9 @@ Welcome to the Group2Final wiki!
 *    Nathan Hensel
 *    Robert Backus
 *    Cameron Barker
+*    Austin Beydler
 *    Michael Kellmeyer
-*    Austin Beydler  
+ 
 
 
 *    [Sprint 1](https://github.com/jvbkw8/Group2Final/wiki/Sprint-1)
