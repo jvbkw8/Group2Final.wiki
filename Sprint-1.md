@@ -16,7 +16,7 @@ October 30th/Engineering Library
 [Website](http://138.197.129.215/Group2Final/)
 
 ###ERD
-[ERD](https://www.draw.io/?state=%7B%22ids%22:%5B%220B8Goo6qg6K2Xc0NWc1EwMWF3Z1k%22%5D,%22action%22:%22open%22,%22userId%22:%22105217537276887232076%22%7D#G0B8Goo6qg6K2Xc0NWc1EwMWF3Z1k)
+[ERD](https://www.draw.io/?state=%7B%22ids%22:%5B%220B8Goo6qg6K2Xc0NWc1EwMWF3Z1k%22%5D,%22action%22:%22open%22,%22userId%22:%22105217537276887232076%22%7D#G0B8Goo6qg6K2Xc0NWc1EwMWF3Z1k)  
 Image of the ERD is also located in the GitHub Repository
 
 ###Database Language (SQL statements)
