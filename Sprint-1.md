@@ -42,4 +42,4 @@ The testing documentation is located inside the requirements document.
 *    Cameron Barker---Bogus Data(https://github.com/jvbkw8/Group2Final/commit/957f60e0a236c8a0c2c4d40ecce65edd0c839ec0)
 *    Robert Backus---ERD(https://github.com/jvbkw8/Group2Final/commit/f794a5380e23d01f0a3617fff1247ffe398b80c8)
 *    Michael Kellmeyer---Clicking Architecture(https://github.com/jvbkw8/Group2Final/commit/33ddbb06ec63b5844996eac1d1a9a495e5dff7a4)
-*    Austin Beydler---Starting login functionality
+*    Austin Beydler---Starting login functionality(Group2Final/login.php)
