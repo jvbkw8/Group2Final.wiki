@@ -40,3 +40,4 @@ Currently we only have one user that has all access to the system. These credent
 (https://github.com/jvbkw8/Group2Final/commit/4c4eaa3b5d764b8b07eb35c8355bd12fe82c55f2)
 *   Austin Beydler---Connection to database on login
 (https://github.com/jvbkw8/Group2Final/commit/090e4f5790dca0e7e3810c340c8c721d8f087421)
+_**We each had more duties, this is simply one commit from everyone. We all modified each other's files**_
