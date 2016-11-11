@@ -14,3 +14,6 @@ After class October 10th/Engineering Building Commons
 
 #Link to Deployment:
 [Website](http://138.197.129.215)
+##Login credentials:
+*   username:test
+*   password:test
