@@ -1,1 +1,16 @@
 This is the Sprint 2 Wiki!
+
+##Members:
+*   Jared Bruemmer
+*   Nathan Hensel
+*   Robert Backus
+*   Cameron Barker
+*   Michael Kellmeyer
+*   Austin Beydler
+
+##Meeting Places/Dates:
+October 10th/In class
+After class October 10th/Engineering Building Commons
+
+#Link to Deployment:
+[Website](http://138.197.129.215/Group2Final)
