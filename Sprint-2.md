@@ -28,9 +28,9 @@ We are using Bootstrap for our UI and all of our elements to make the system hav
 Currently we only have one user that has all access to the system. These credentials are included above. 
 
 ##Responsibilities:
-*   Jared Bruemmer
-*   Nathan Hensel
-*   Robert Backus
-*   Cameron Barker
-*   Michael Kellmeyer
-*   Austin Beydler
+*   Jared Bruemmer---
+*   Nathan Hensel---
+*   Robert Backus---
+*   Cameron Barker---
+*   Michael Kellmeyer---
+*   Austin Beydler---
