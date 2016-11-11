@@ -13,4 +13,4 @@ October 10th/In class
 After class October 10th/Engineering Building Commons
 
 #Link to Deployment:
-[Website](http://138.197.129.215/Group2Final)
+[Website](http://138.197.129.215)
