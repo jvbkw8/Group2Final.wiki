@@ -28,7 +28,8 @@ We are using Bootstrap for our UI and all of our elements to make the system hav
 Currently we only have one user that has all access to the system. These credentials are included above. 
 
 ##Responsibilities:
-*   Jared Bruemmer---(https://github.com/jvbkw8/Group2Final/commit/9be4d5b1099c70c68e9edeec7d7501d2cba8e2b8)
+*   Jared Bruemmer---Upload Page
+(https://github.com/jvbkw8/Group2Final/commit/9be4d5b1099c70c68e9edeec7d7501d2cba8e2b8)
 *   Nathan Hensel---(https://github.com/jvbkw8/Group2Final/commit/a0d31a0874bc74f4412b842279e92969f1b84639)
 *   Robert Backus---(https://github.com/jvbkw8/Group2Final/commit/b9f87af8ded7e29836428f06e9196d3568781b96)
 *   Cameron Barker---(https://github.com/jvbkw8/Group2Final/commit/89e1d50f62d56ac1592f0c823d0c3c1c4a06d210)
