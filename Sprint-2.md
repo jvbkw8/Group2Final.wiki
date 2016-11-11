@@ -21,6 +21,8 @@ After class October 10th/Engineering Building Commons
 ##DML:
 [DML](https://drive.google.com/drive/folders/0B1oYt3lP_PTBYUJtR3JSXzBGclE)
 
+##User Accounts:
+Currently we only have one user that has all access to the system. These credentials are included above. 
 
 ##Responsibilities:
 *   Jared Bruemmer
