@@ -18,6 +18,9 @@ After class October 10th/Engineering Building Commons
 *   username:test
 *   password:test
 
+##DML:
+
+
 ##Responsibilities:
 *   Jared Bruemmer
 *   Nathan Hensel
