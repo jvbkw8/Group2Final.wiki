@@ -21,6 +21,9 @@ After class October 10th/Engineering Building Commons
 ##DML:
 [DML](https://drive.google.com/drive/folders/0B1oYt3lP_PTBYUJtR3JSXzBGclE)
 
+##UI Elements:
+We are using Bootstrap for our UI and all of our elements to make the system have more of a flow across the entire thing.
+
 ##User Accounts:
 Currently we only have one user that has all access to the system. These credentials are included above. 
 
