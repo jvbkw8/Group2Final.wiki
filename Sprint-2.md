@@ -17,3 +17,11 @@ After class October 10th/Engineering Building Commons
 ##Login credentials:
 *   username:test
 *   password:test
+
+##Responsibilities:
+*   Jared Bruemmer
+*   Nathan Hensel
+*   Robert Backus
+*   Cameron Barker
+*   Michael Kellmeyer
+*   Austin Beydler
