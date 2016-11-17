@@ -19,7 +19,9 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * Bootstrap
         * (https://github.com/jvbkw8/Group2Final/commit/18d421f4fbd15b05b2b6e326dc4325c9fd5901c2)    
     * Deployment link added to Readme
-        * (https://github.com/jvbkw8/Group2Final/commit/a760ec1a1ad146909225fc2756ea40fd4349f82b)    
+        * (https://github.com/jvbkw8/Group2Final/commit/a760ec1a1ad146909225fc2756ea40fd4349f82b) 
+    * User Documentation
+        * (https://docs.google.com/document/d/1dzvmMxbfZTPn__dDO6yNBAfx_-EUjkgfHgE4nUpckVc/edit)   
              
 * Nathan Hensel
     * UI elements
@@ -39,4 +41,3 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * DML files(link above, commit below)
   
     
-
