@@ -43,7 +43,7 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * Include Check box for User Name
        * (https://github.com/jvbkw8/Group2Final/commit/5d60a66146e1f08e75ce3dde069d9ed6af33cccc)
     * Add Color to Active when box is selected 
-        *(https://github.com/jvbkw8/Group2Final/commit/609e39a04162858f5cfa71db0e62166cc1bcd0bb)
+       * (https://github.com/jvbkw8/Group2Final/commit/609e39a04162858f5cfa71db0e62166cc1bcd0bb)
     * Create Wiki
     * Back Log
     * Updated Clicking
