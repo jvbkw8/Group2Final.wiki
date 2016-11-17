@@ -9,8 +9,10 @@ This is the Sprint 3 Wiki!
 *   Austin Beydler
 
 ##Meeting Places/Dates:
-Kick of meeting: November 15, 2016 2:00 - 3:30 PM   
-Normal Meeting: November 17, 2016 2:00 - 3:30 PM
+Kick of meeting: November 15, 2016 2:00 - 3:30 PM  
+     * All member attended  
+Normal Meeting: November 17, 2016 2:00 - 3:30 PM    
+    * All member attended
 
 ##Responsibilities and Git Hub Commits
 * Jared Bruemmer   
