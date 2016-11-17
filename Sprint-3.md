@@ -44,9 +44,31 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
        * (https://github.com/jvbkw8/Group2Final/commit/5d60a66146e1f08e75ce3dde069d9ed6af33cccc)
     * Add Color to Active when box is selected 
        * (https://github.com/jvbkw8/Group2Final/commit/609e39a04162858f5cfa71db0e62166cc1bcd0bb)
-    * Create Wiki
+    * Create Sprint 3 Wiki
     * Back Log
     * Updated Clicking
+* Robert Backus
+    * Checking Valid Files
+       * (https://github.com/jvbkw8/Group2Final/commit/0ac4fda57ff60be9a4cad37648aba31cdea05e1c)    
+    * Upload File Check
+        * (https://github.com/jvbkw8/Group2Final/commit/895060d1b6b3ac4d6621b1d965a1fdf4d267c88b)    
+    *Permissions
+       * (https://github.com/jvbkw8/Group2Final/commit/310208394e403a06b68375833dbabd130543b79d)
+* Cameron Barker
+    * Testing
+    * Header Work
+       * (https://github.com/jvbkw8/Group2Final/commit/67a1e3fe66b7e11e4b7c18cbf8b55f9df0e94a5d)    
+       * (https://github.com/jvbkw8/Group2Final/commit/eaba4fbfb0e34c6415bffaaf9f4c71d9320f7d0d)    
+       * (https://github.com/jvbkw8/Group2Final/commit/8f3457b59821fc8bb7c222e56f5e0c99e0c178ed)
+    * Login Verify
+       * (https://github.com/jvbkw8/Group2Final/commit/aa08cb71f3c42ffc98a2dbec225ffc652dbb8677)
+    * Sign Up Verify
+       * (https://github.com/jvbkw8/Group2Final/commit/9fba368c382f2bc5eafe9651f393c71ca206f699)    
+* Michael Kellmeyer 
+    * Web map 
+    * Logo created
+        * (https://github.com/jvbkw8/Group2Final/commit/68ccf53a8abae35370fec9eeadc8205f8bb85cd1)
+
 
   
     
