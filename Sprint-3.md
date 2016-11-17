@@ -39,5 +39,8 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * Permissions
         * (https://github.com/jvbkw8/Group2Final/commit/c527a7ace79af12ba515e9ee9614c282b3b0c948)    
     * DML files(link above, commit below)
+* Austin Beydler
+    * Include Check box for User Name
+       * 
   
     
