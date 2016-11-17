@@ -41,6 +41,6 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * DML files(link above, commit below)
 * Austin Beydler
     * Include Check box for User Name
-       * 
+       * (https://github.com/jvbkw8/Group2Final/commit/5d60a66146e1f08e75ce3dde069d9ed6af33cccc)
   
     
