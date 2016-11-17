@@ -14,4 +14,4 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
 
 ##Responsibilities and Git Hub Commits
 * Jared Bruemmer
-+ Upload page, deployment link added to Readme
+    *Upload page, deployment link added to Readme
