@@ -34,7 +34,6 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * Insert and delete file
     * Header
         * (https://github.com/jvbkw8/Group2Final/commit/747cf25cfc406fab16abee1614d4219095ca6e0b)    
-
     * Search
         * (https://github.com/jvbkw8/Group2Final/commit/a0d31a0874bc74f4412b842279e92969f1b84639)
         * (https://github.com/jvbkw8/Group2Final/commit/a0d31a0874bc74f4412b842279e92969f1b84639)       
