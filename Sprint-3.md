@@ -70,7 +70,7 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
     * Web map 
     * Logo created
         * (https://github.com/jvbkw8/Group2Final/commit/68ccf53a8abae35370fec9eeadc8205f8bb85cd1)     
-## Back Log: 
+##Back Log: 
 * Changes to Sprint 2   
     * Made clear who was in charge of DML in responsibilities section (Nathan Hensel)   
     * Listed all responsibilities with commits to git int the responsibilities section    
