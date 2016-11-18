@@ -69,7 +69,7 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
 * Michael Kellmeyer 
     * Web map 
     * Logo created
-        * (https://github.com/jvbkw8/Group2Final/commit/68ccf53a8abae35370fec9eeadc8205f8bb85cd1)
+        * (https://github.com/jvbkw8/Group2Final/commit/68ccf53a8abae35370fec9eeadc8205f8bb85cd1)     
 ##Back Log:
 * Changes to Sprint 2   
     * Made clear who was in charge of DML in responsibilities section (Nathan Hensel)   
