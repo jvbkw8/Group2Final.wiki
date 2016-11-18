@@ -69,7 +69,7 @@ Normal Meeting: November 17, 2016 2:00 - 3:30 PM
 * Michael Kellmeyer 
     * Web map 
     * Logo created   
-## Back Log:   
+##Back Log:        
 * Changes to Sprint 2   
     * Made clear who was in charge of DML in responsibilities section (Nathan Hensel)   
     * Listed all responsibilities with commits to git int the responsibilities section    
