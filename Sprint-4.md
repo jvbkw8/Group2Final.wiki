@@ -21,4 +21,4 @@ Kick of meeting: November 27, 2016 4:00 PM
 *   Robert Backus---backlog of requirements analysis (documenting what was not complete and why)
 *   Cameron Barker---admin page, testing documentation updated
 *   Michael Kellmeyer---webmap updated
-*   Austin Beydler---
+*   Austin Beydler---additional testing
