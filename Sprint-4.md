@@ -11,7 +11,6 @@
 ##Meeting Places/Dates:
 Kick of meeting: November 27, 2016 4:00 PM  
      * All members attended  
-
      * Tasks and responsibilities assigned
 
 ##Responsibilities
