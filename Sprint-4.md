@@ -17,7 +17,7 @@ Kick of meeting: November 27, 2016 4:00 PM
 ##Responsibilities
 *   Jared Bruemmer---user documentation updated, wiki
 *   Nathan Hensel---readme updated, view, download, search
-*   Robert Backus---
-*   Cameron Barker---admin page
+*   Robert Backus---backlog of requirements analysis (documenting what was not complete and why)
+*   Cameron Barker---admin page, testing documentation updated
 *   Michael Kellmeyer---webmap updated
 *   Austin Beydler---
