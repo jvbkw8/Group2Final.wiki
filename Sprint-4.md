@@ -15,7 +15,7 @@ Kick of meeting: November 27, 2016 4:00 PM
      * Reviewed Sprint Feedback
 
 ##Responsibilities
-*   Jared Bruemmer---user documentation updated
+*   Jared Bruemmer---user documentation updated, wiki
 *   Nathan Hensel---readme updated, view, download, search
 *   Robert Backus---
 *   Cameron Barker---admin page
