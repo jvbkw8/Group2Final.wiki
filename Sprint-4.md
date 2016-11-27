@@ -12,7 +12,8 @@
 Kick of meeting: November 27, 2016 4:00 PM  
      * All members attended  
      * Tasks and responsibilities assigned  
-     * Reviewed Sprint Feedback
+     * Reviewed Sprint Feedback  
+     * Members worked on duties during meeting and offered advice to teammates
 
 ##Responsibilities
 *   Jared Bruemmer---user documentation updated, wiki
