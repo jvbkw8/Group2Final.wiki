@@ -14,9 +14,9 @@ Kick of meeting: November 27, 2016 4:00 PM
      * Tasks and responsibilities assigned
 
 ##Responsibilities
-*   Jared Bruemmer---
-*   Nathan Hensel---
+*   Jared Bruemmer---user documentation updated
+*   Nathan Hensel---readme updated
 *   Robert Backus---
-*   Cameron Barker---
-*   Michael Kellmeyer---
+*   Cameron Barker---admin page
+*   Michael Kellmeyer---webmap updated
 *   Austin Beydler---
