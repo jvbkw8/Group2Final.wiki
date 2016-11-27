@@ -10,13 +10,14 @@
 
 ##Meeting Places/Dates:
 Kick of meeting: November 27, 2016 4:00 PM  
-     * All members attended 
+     * All members attended  
+
      * Tasks and responsibilities assigned
 
 ##Responsibilities
-*   Jared Bruemmer
-*   Nathan Hensel
-*   Robert Backus
-*   Cameron Barker
-*   Michael Kellmeyer
-*   Austin Beydler
+*   Jared Bruemmer---
+*   Nathan Hensel---
+*   Robert Backus---
+*   Cameron Barker---
+*   Michael Kellmeyer---
+*   Austin Beydler---
