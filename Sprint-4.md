@@ -1,1 +1,22 @@
-This is the Sprint 4 Wiki!
+#Sprint 4 Wiki
+
+##Members:
+*   Jared Bruemmer
+*   Nathan Hensel
+*   Robert Backus
+*   Cameron Barker
+*   Michael Kellmeyer
+*   Austin Beydler
+
+##Meeting Places/Dates:
+Kick of meeting: November 27, 2016 4:00 PM  
+     * All members attended 
+     * Tasks and responsibilities assigned
+
+##Responsibilities
+*   Jared Bruemmer
+*   Nathan Hensel
+*   Robert Backus
+*   Cameron Barker
+*   Michael Kellmeyer
+*   Austin Beydler
