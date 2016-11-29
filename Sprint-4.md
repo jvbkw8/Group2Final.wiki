@@ -19,8 +19,12 @@ Kick of meeting: November 27, 2016 4:00 PM
 ##Responsibilities
 *   Jared Bruemmer---user documentation updated, wiki
 *   Nathan Hensel---readme updated, view, download, search
+(https://github.com/jvbkw8/Group2Final/commit/0473330e8208597a7e79a30e59e48fda495d08c2)
+(https://github.com/jvbkw8/Group2Final/commit/2e6ffe4973dc6cc2bdc4279ae5dfa0520f73f175)
 *   Robert Backus---backlog of requirements analysis (documenting what was not complete and why)
 *   Cameron Barker---admin page, testing documentation updated
+(https://github.com/jvbkw8/Group2Final/commit/363d657c1564798e4bb0457701777f73b7e43207)
+(https://github.com/jvbkw8/Group2Final/commit/46b90a1b3d938b4d0058720c22c5ddbeaced4977)
 *   Michael Kellmeyer---webmap updated
 (https://github.com/jvbkw8/Group2Final/commit/be960fe398b39967f7be49521099f7baae309740)
 *   Austin Beydler---additional testing
